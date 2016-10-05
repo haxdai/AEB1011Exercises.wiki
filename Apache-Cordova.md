@@ -15,7 +15,7 @@ sudo npm install -g cordova
 
 If you are a Windows user, drop the sudo prefix. npm should resolve cordova dependencies and install it.
 
-## Check cordova instalation
+## Check cordova installation
 
 Type the following command in a shell (for Windows users, console or command prompt)
 
