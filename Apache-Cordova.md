@@ -13,4 +13,14 @@ Type the following command in a shell (for Windows users, console or command pro
 sudo npm install -g cordova
 ````
 
-If you are a windows user, drop the sudo prefix. npm should resolve cordova dependencies and install it.
+If you are a Windows user, drop the sudo prefix. npm should resolve cordova dependencies and install it.
+
+## Check cordova instalation
+
+Type the following command in a shell (for Windows users, console or command prompt)
+
+````sh
+cordova -version
+````
+
+Apache Cordova version should be displayed
