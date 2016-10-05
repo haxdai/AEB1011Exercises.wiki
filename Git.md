@@ -24,23 +24,16 @@ git version should be displayed.
 
 ## Windows users
 
-1. Go to the node js [downloads page](https://nodejs.org/en/download/) and download the installer (.msi) for your OS architecture and version
-2. Once downloaded open the installer and follow the setup wizard. You will need administrator privileges.
+1. Go to the git [downloads page](https://git-scm.com/download/win) and download the installer (.exe) for your OS architecture and version
+2. Once downloaded open the installer and follow the setup wizard using default options. You will need administrator privileges.
 
-Node is installed by default at C:/Program Files/nodejs
+Git is installed by default at C:/Program Files/Git. Environment variables are configured by default so you can use git from anywhere.
 
-### Set environment variables
-In order to use node from anywhere, you must include the installation folder path to your environment variables.
-
-1. Go to Control Panel -> System -> Advanced System Settings -> Environment variables
-2. Select PATH and click edit
-3. Add an entry to the node install folder
-
-### Check node installation
+### Check git installation
 
 Open console or a command line prompt and write the following command
 
 ````sh
-node --version
+git --version
 ````
-Node version should be displayed.
+git version should be displayed.
