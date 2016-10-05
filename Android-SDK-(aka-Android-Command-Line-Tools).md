@@ -1,4 +1,4 @@
-# What is android SDK
+# What is Android SDK
 The Android SDK provides API libraries and developer tools necessary to build, test, and debug mobile apps for Android OS. Android SDK can be used in several IDEs for App development, such as Eclipse or Android Studio.
 
 #Installing Android SDK
