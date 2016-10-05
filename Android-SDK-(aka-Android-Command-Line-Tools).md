@@ -17,3 +17,6 @@ In order to use the Android SDK tools from anywhere, you must include the instal
 4. Click OK
 5. Select PATH from the variables list and click edit
 6. Add two new entries with values <code>%ANDROID_HOME%\tools</code> and <code>%ANDROID_HOME%\platform-tools</code>
+
+#### For linux users
+Update your bashrc file to include the corresponding variables.
