@@ -27,11 +27,18 @@ Ant version should be displayed.
 1. Go to the Ant [downloads page](http://ant.apache.org/bindownload.cgi) and download the package for the binary distribution (apache-ant-XXX-bin.zip or apache-ant-XXX-bin.tar.gz)
 2. Once downloaded extract the package to a safe location (i.e. C:\ant).
 
-### Check git installation
+### Set environment variables
+In order to use Ant from anywhere, you must include the installation folder path to your environment variables.
+
+1. Go to Control Panel -> System -> Advanced System Settings -> Environment variables
+2. Select PATH and click edit
+3. Add an entry to the Ant install folder
+
+### Check Ant installation
 
 Open console or a command line prompt and write the following command
 
 ````sh
-git --version
+ant -version
 ````
-git version should be displayed.
+Ant version should be displayed.
