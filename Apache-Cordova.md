@@ -8,7 +8,7 @@ From the official Web page:
 
 You must have nodejs properly installed and configured because npm (node package manager) is used to install cordova. Should you need to install nodejs refer to the wiki page on how to do it.
 
-* Type the following command in a shell (for Windows users, console or command prompt)
+Type the following command in a shell (for Windows users, console or command prompt)
 ````sh
 sudo npm install -g cordova
 ````
