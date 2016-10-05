@@ -32,7 +32,7 @@ In order to use Ant from anywhere, you must include the installation folder path
 
 1. Go to Control Panel -> System -> Advanced System Settings -> Environment variables
 2. Select PATH and click edit
-3. Add an entry to the Ant install folder
+3. Add an entry to the Ant bin folder (i.e. C:\ant\bin)
 
 ### Check Ant installation
 
